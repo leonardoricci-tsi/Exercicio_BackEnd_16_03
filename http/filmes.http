@@ -1,0 +1,46 @@
+@url = http://localhost:3000/filmes
+GET {{url}}
+
+###
+GET {{url}}/20
+
+###
+POST {{url}}
+Content-Type: application/json
+
+{
+  "id": 1,
+  "titulo": "Spider-Man: Across the Spider-Verse",
+  "diretor": " Joaquim Dos Santos",
+  "ano": 2023,
+  "assistido": false
+}
+
+
+
+###
+PUT {{url}}/2
+Content-Type: application/json
+
+{
+  "id": 1,
+  "titulo": "Billis, a sapinha",
+  "diretor": "Serano Victor",
+  "ano": 2026,
+  "assistido": true
+}
+
+###
+PUT {{url}}/1
+Content-Type: application/json
+
+{
+  "id": 1,
+  "titulo": "Invocação do Mal 2",
+  "diretor": "James Wan",
+  "ano": 2009,
+  "assistido": true
+}
+
+###
+DELETE {{url}}/2
