@@ -15,7 +15,7 @@ A API permite realizar as seguintes operações:
 
 - [x] **Listar todos os filmes**: Retorna a lista completa de filmes cadastrados.
 - [x] **Buscar por ID**: Retorna os detalhes de um filme específico.
-- [x] **Cadastrar filme**: Adiciona um novo filme ao sistema (Gera ID automaticamente).
+- [x] **Cadastrar filme**: Adiciona um novo filme ao sistema
 - [x] **Atualizar filme**: Altera informações de um filme já existente.
 - [x] **Remover filme**: Exclui um filme do catálogo.
 
